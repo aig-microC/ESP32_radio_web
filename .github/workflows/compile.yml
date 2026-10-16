@@ -1,0 +1,29 @@
+name: compilar
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  arduino-cli:
+    name: Compilar con arduino-cli (perfil estable)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar arduino-cli
+        uses: arduino/setup-arduino-cli@v2
+
+      - name: Registrar el índice del núcleo ESP32 (Espressif)
+        run: |
+          arduino-cli core update-index \
+            --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+
+      - name: Compilar con el perfil estable
+        # En el runner, el directorio de trabajo ES la carpeta del sketch
+        # (no hay un subdirectorio ESP32_radio_web), por eso se compila con ".".
+        # El perfil de sketch.yaml fija el núcleo y las bibliotecas a las
+        # versiones de referencia y descarga lo que falte. Ver README §10.6.
+        run: arduino-cli compile --profile estable .

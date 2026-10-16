@@ -1,0 +1,38 @@
+# Artefactos de compilación de arduino-cli. Se regeneran al compilar:
+#   arduino-cli compile --profile estable ESP32_radio_web
+/build/
+/sketch/
+
+# Artefactos que genera pruebas/correr.sh. Se reconstruyen solos al correr el
+# banco y se crean DENTRO de pruebas/ para no mezclarse con las fuentes:
+#   roto.ino         copia del sketch con el bug reintroducido a proposito
+#   test_status.cpp  la expresion de /status sacada del sketch, hecha C++
+#   test_status      ese .cpp compilado con g++ en el host
+#   test_barrido.cpp la funcion del barrido circular sacada del sketch, hecha C++
+#   test_barrido     ese .cpp compilado con g++ en el host
+#   final.js         el <script> de la web, extraido del propio sketch
+/pruebas/roto.ino
+/pruebas/test_status.cpp
+/pruebas/test_status
+/pruebas/test_barrido.cpp
+/pruebas/test_barrido
+/pruebas/final.js
+
+# Binarios sueltos de pruebas antiguas.
+/pruebas/test_roto
+
+# Copias de seguridad y ficheros temporales
+*.bak
+*.tmp
+*.orig
+*~
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Salidas de la conversion a PDF, por si se generan en el repositorio
+*.aux
+*.log
+*.out
+*.toc

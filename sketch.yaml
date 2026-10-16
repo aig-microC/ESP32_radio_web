@@ -1,0 +1,22 @@
+# Perfil de compilacion reproducible (arduino-cli >= 0.35 / 1.x).
+#
+#   arduino-cli compile --profile estable ESP32_radio_web
+#
+# El perfil fija plataforma y bibliotecas a la versión exacta con la que el
+# proyecto se ha probado, con independencia de lo que haya instalado en el
+# equipo. Sirve de "vuelta atras": si una version mas nueva deja de compilar o
+# se comporta mal, basta con volver a compilar con el perfil.
+#
+# Para probar las versiones mas recientes, compilar SIN --profile (usa lo que
+# haya instalado). Ver README §10.6.
+profiles:
+  estable:
+    fqbn: esp32:esp32:esp32s3:FlashSize=16M,PartitionScheme=app3M_fat9M_16MB,FlashMode=qio,PSRAM=opi,USBMode=hwcdc,CDCOnBoot=default
+    platforms:
+      - platform: esp32:esp32 (3.3.12)
+        platform_index_url: https://espressif.github.io/arduino-esp32/package_esp32_index.json
+    libraries:
+      - ESP32-audioI2S-master (4.0.0)
+      - ESP Async WebServer (3.12.1)
+      - Async TCP (3.5.0)
+    notes: Versiones de referencia del proyecto (README §3).

@@ -1,0 +1,14 @@
+# Normaliza los finales de línea en el texto (LF) y marca los binarios.
+* text=auto eol=lf
+
+*.ino text
+*.md text
+*.py text
+*.sh text
+*.js text
+*.yml text
+*.yaml text
+
+*.jpg binary
+*.png binary
+*.pdf binary
