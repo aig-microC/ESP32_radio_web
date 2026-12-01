@@ -19,6 +19,8 @@ Este proyecto se ha generado con la ayuda de varias [*IA*](https://es.wikipedia.
 
 > **(\*) Nota**: *Big Pickle* es un modelo *stealt* (identidad de *IA* ocultada) que proporciona *opencode* gratuitamente durante un periodo indeterminado de tiempo (según indican sirve para el entrenamiento de la *IA* y su sistema). Los datos que maneja pueden ser transferidos fuera de la máquina por lo que no se debe permitir que maneje información personal o confidencial. La IA en *Big Pickle* puede cambiar de tiempo en tiempo (y lo puedes observar por el cambio de comportamiento cuando lleves unas cuantas sesiones con una *IA* y notes que las respuestas empiezan a tener un *aire* diferente).
 
+> **NOTA**: Es necesario utilizar las versiones de placas y bibliotecas descritas en el código. Versiones más recientes pueden no funcionar o funcionar de manera diferente a la esperada.
+
 ---
 
 ## 1. Introducción

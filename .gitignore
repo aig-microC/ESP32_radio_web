@@ -36,3 +36,6 @@ __pycache__/
 *.log
 *.out
 *.toc
+
+# Ejecutable
+/ejecutable/
