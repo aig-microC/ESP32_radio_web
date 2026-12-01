@@ -4,9 +4,9 @@
 
 **Autor**: Angel de la Iglesia Gonzalo
 
-**Versión/rev**: 1/0
+**Versión/rev**: 1/1
 
-**Fecha**: 20261016
+**Fecha**: 20261201
 
 **Summary:** This project implements an internet radio receiver using an ESP32-S3-WROOM-1-N16R8 microcontroller. The receiver is controllable via a local Wi-Fi network from a personal computer or mobile device through an HTML interface. The hardware components employed include: ESP32-S3-WROOM-1-N16R8 microcontroller, PCM5102A DAC and a PAM8403 Amplifier Module (without potentiometer).
 
